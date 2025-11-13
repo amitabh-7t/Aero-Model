@@ -1,0 +1,5 @@
+train: train
+val: val
+
+nc: 10
+names: ['ball','bicycle','cardboard_box','fire_extinguisher','jerry_can','lifeguard_tube','motor_scooter','plastic_drum','sandbag','traffic_cone']
